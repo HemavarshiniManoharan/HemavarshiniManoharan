@@ -1,30 +1,48 @@
 # Hi there 👋 I'm Hemavarshini
 
-🎓 B.Tech Electronics & Communication Engineering
-📊 Data Science & Analytics enthusiast
-💻 Skilled in Python, SQL, Excel, Power BI & Tableau
-🤖 Exploring Machine Learning and Data-driven solutions
+🎓 B.Tech Electronics & Communication Engineering  
+📊 Data Science & AI enthusiast  
+💻 Skilled in Python, SQL, MySQL, Excel, Power BI & Tableau  
+🤖 Interested in Machine Learning, Deep Learning & Generative AI  
+🧠 Exploring LLMs, RAG & AI-powered applications  
 
-### 🔧 Skills
+### 🔧 Technical Skills
 
-* Python | SQL | Excel
-* Power BI | Tableau
-* Data Analysis | Data Visualization | EDA
-* Machine Learning
-* Pandas | NumPy | Matplotlib | Seaborn
+- **Programming:** Python, SQL
+- **Databases:** MySQL
+- **Data Analysis:** Excel, Pandas, NumPy, Data Cleaning, EDA
+- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn, Classification, Regression, Clustering
+- **Deep Learning:** TensorFlow, Keras, CNN
+- **NLP:** Text Classification, TF-IDF, Sentiment & Toxicity Analysis
+- **Generative AI:** LLMs, RAG, FAISS, Sentence Transformers
+- **Tools:** Git, GitHub, Jupyter Notebook, Streamlit, Gradio
 
-### 🤖 ML & AI Algorithms
+### 🤖 Machine Learning & AI
 
-* Linear Regression
-* Random Forest
-* K-Means Clustering
-* DBSCAN
-* CNN / Deep Learning
-* Natural Language Processing (NLP)
+- Linear & Logistic Regression
+- Random Forest
+- XGBoost
+- K-Means Clustering
+- DBSCAN
+- CNN & Deep Learning
+- Natural Language Processing (NLP)
+- LLM-based Applications
+- Retrieval-Augmented Generation (RAG)
+- AI-powered Document Q&A
 
-### 💻 Currently Learning
+### 📈 Areas of Interest
 
-Data Science, Machine Learning & advanced analytics
+- Data Analytics & Business Intelligence
+- Predictive Modeling
+- Fraud Detection & Risk Scoring
+- Time Series Forecasting
+- Generative AI & LLM Applications
+- AI-powered Analytics Solutions
+
+### 💻 Currently Exploring
+
+Advanced Machine Learning, Generative AI, LLMs, RAG and real-world AI applications.
 
 ### 📫 Connect with me
 
